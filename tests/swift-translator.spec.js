@@ -11,7 +11,10 @@ import { test, expect } from '@playwright/test';
  * Total: 35 Test Cases
  */
 
-// Helper function to perform translation
+/**
+ * @param {import('@playwright/test').Page} page
+ * @param {string} singlishText
+ */
 async function translateText(page, singlishText) {
   const inputBox = page.locator('textarea[placeholder*="Input Your Singlish Text"]');
   await inputBox.clear();
